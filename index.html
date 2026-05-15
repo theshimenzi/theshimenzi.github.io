@@ -1,0 +1,216 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Národní Muzeum - Fiktivní Projekt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="sticky-nav">
+        <div class="logo-box"><img src="logo.png" alt="Národní Muzeum logo" class="logo-img"></div>
+        <div class="burger-menu" id="burger">
+            <span></span><span></span><span></span>
+        </div>
+        <nav class="nav-links" id="menu">
+            <a href="#hero">Domů</a>
+            <a href="#expozice">Expozice</a>
+            <a href="#novinky">Novinky</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-banner" data-fetch="true">
+            <div class="carousel-dots"></div>
+        </section>
+
+        <div class="info-bar marquee">
+            <div class="marquee-track">
+                <span>Zažijte novou expozici. | Rezervujte vstupenky online. | Otevřeno denně 9–18.</span>
+                <span>Zažijte novou expozici. | Rezervujte vstupenky online. | Otevřeno denně 9–18.</span>
+                <span>Zažijte novou expozici. | Rezervujte vstupenky online. | Otevřeno denně 9–18.</span>
+                <span>Zažijte novou expozici. | Rezervujte vstupenky online. | Otevřeno denně 9–18.</span>
+                <span>Zažijte novou expozici. | Rezervujte vstupenky online. | Otevřeno denně 9–18.</span>
+                <span>Zažijte novou expozici. | Rezervujte vstupenky online. | Otevřeno denně 9–18.</span>
+            </div>
+        </div>
+
+        <section id="expozice" class="expo-section">
+            <div class="section-header">
+                <h2>Naše expozice</h2>
+                <p>Každá místnost přináší jiné téma — od živelného světa zvířat po archeologické nálezy.</p>
+            </div>
+
+            <div class="expo-grid" id="expo-grid">
+                <!-- Data se načtou přes JavaScript včetně odpočtu -->
+            </div>
+        </section>
+
+        <section id="novinky" class="news-section">
+            <div class="news-main">
+                <img src="novina.jpg" alt="Starověký Egypt" class="news-main-img">
+                <div class="news-main-text">
+                    <h2>HLAVNÍ UDÁLOST</h2>
+                    <h3>Tajemství starověkého Egypta</h3>
+                    <p>Přijďte prozkoumat nově objevené artefakty a zrestaurované sarkofágy z Údolí králů. Unikátní výstava otevírá již brzy. Doporučujeme včasnou rezervaci!</p>
+                </div>
+            </div>
+
+            <div class="news-side">
+                <div class="news-small">
+                    <img src="news-evoluce.jpg" alt="Přednáška Evoluce" class="news-small-img">
+                    <div class="news-small-text">
+                        <h3>Přednáškový cyklus: Evoluce</h3>
+                        <p>Fascinující cesta lidskou historií každé úterý v 17:00. Pro studenty vstup zdarma.</p>
+                    </div>
+                </div>
+                <div class="news-small">
+                    <img src="news-kavarna.jpg" alt="Kavárna" class="news-small-img">
+                    <div class="news-small-text">
+                        <h3>Kavárna pod kupolí</h3>
+                        <p>Vychutnejte si výběrovou kávu a domácí dezerty s dechberoucím výhledem.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sponsors-section">
+            <h3 class="sponsors-title">Hlavní mediální partneři</h3>
+            <div class="sponsors-logos">
+                <a href="https://www.ceskatelevize.cz" target="_blank" rel="noopener"><img src="ct.png" alt="ČT" class="sponsor-img"></a>
+                <a href="https://tv.nova.cz" target="_blank" rel="noopener"><img src="nova.png" alt="Nova" class="sponsor-img"></a>
+                <a href="https://www.iprima.cz" target="_blank" rel="noopener"><img src="prima.png" alt="Prima" class="sponsor-img"></a>
+                <a href="https://www.rozhlas.cz" target="_blank" rel="noopener"><img src="rozhlas.png" alt="Rozhlas" class="sponsor-img"></a>
+                <a href="https://www.seznam.cz" target="_blank" rel="noopener"><img src="seznam.png" alt="Seznam" class="sponsor-img"></a>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+            <h2>Často kladené dotazy (FAQ)</h2>
+
+            <div class="faq-item">
+                <button type="button" class="faq-q">Jak si rezervuji vstupenku?<span class="faq-icon">+</span></button>
+                <p class="faq-a">Rezervace probíhá v sekci REZERVACE dole na této stránce. Vyplňte formulář, zvolte datum, čas a počet osob.</p>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-q">Kdy je muzeum otevřeno?<span class="faq-icon">+</span></button>
+                <p class="faq-a">Otevřeno je denně 9:00–18:00. Během státních svátků a speciálních akcí (např. Pražská muzejní noc) mohou být otevírací hodiny prodloužené.</p>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-q">Kde najdu mapu expozic?<span class="faq-icon">+</span></button>
+                <p class="faq-a">Tištěnou mapu expozic získáte zdarma na pokladně. Můžete si ji také stáhnout přímo do mobilu pomocí QR kódu ve vstupní hale.</p>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-q">Jsou k dispozici audioprůvodci?<span class="faq-icon">+</span></button>
+                <p class="faq-a">Ano, audioprůvodci jsou k zapůjčení na pokladně v češtině, angličtině, němčině a španělštině za poplatek 50 Kč. Alternativou je naše mobilní aplikace, která průvodce obsahuje zdarma.</p>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q">Kolik stojí vstupné?<span class="faq-icon">+</span></button>
+                <p class="faq-a">Základní vstupné je 250 Kč. Zlevněné pro studenty a seniory za 150 Kč, děti do 15 let za 100 Kč. Nabízíme také výhodné rodinné vstupné za 600 Kč.</p>
+            </div>
+
+        </section>
+
+        <section class="reviews-section">
+            <h2>RECENZE</h2>
+            <div class="reviews-grid">
+                <div class="review-box">
+                    <h3>Šimon P.</h3>
+                    <p>"Byl tam i Sid z doby ledové, velice doporučuji!"</p>
+                </div>
+                <div class="review-box">
+                    <h3>Petr M.</h3>
+                    <p>"Neskutečná architektura! Už jen pohled na Panthenon vám vyrazí dech."</p>
+                </div>
+                <div class="review-box">
+                    <h3>Karel D.</h3>
+                    <p>"Přišel jsem jen kvůli Wi-Fi zdarma, protože pršelo. Zjistil jsem, že mají i dinosaury. Slušnej bonus."</p>
+                </div>
+                <div class="review-box">
+                    <h3>Jarmila K.</h3>
+                    <p>"Hledala jsem záchody a omylem jsem prošla celou evolucí lidstva. Značení nic moc, ale vzdělala jsem se."</p>
+                </div>
+                <div class="review-box">
+                    <h3>Honza R.</h3>
+                    <p>"Chtěl jsem si nenápadně odnést kousek meteoritu, ale paní uvaděčka měla překvapivě dobrou kondičku."</p>
+                </div>
+                <div class="review-box">
+                    <h3>Marie T.</h3>
+                    <p>"Kavárna fajn, ale ten vycpaný nosorožec na mě u toho kafe celou dobu hrozně blbě koukal. 4/5."</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-form-section">
+            <div class="map-box">
+                <h2>MAPA</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2560.100913904675!2d14.42845231571816!3d50.07923797942631!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b9491a5ccb1cb%3A0xc6c71f92e07bfaf9!2zTsOhcm9kbsOtIG11emV1bQ!5e0!3m2!1scs!2scz!4v1680000000000!5m2!1scs!2scz"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="form-box">
+                <h2>REZERVACE</h2>
+                <form id="reservation-form" action="save_form.php" method="POST">
+                    <input type="text" name="name" placeholder="Jméno a příjmení" required>
+                    <input type="email" name="email" placeholder="E-mail" required>
+                    <input type="tel" name="phone" placeholder="Telefon" required>
+                    <input type="date" name="date" required>
+                    <input type="time" name="time" required>
+                    <input type="number" name="people" min="1" placeholder="Počet osob" required>
+                    <select name="ticket_type" required>
+                        <option value="">Vyberte typ vstupenky</option>
+                        <option value="Dospělý">Dospělý (250 Kč)</option>
+                        <option value="Dítě">Dítě do 15 let (100 Kč)</option>
+                        <option value="Snížené">Studenti / Senioři (150 Kč)</option>
+                        <option value="Rodinná">Rodinná 2+2 (600 Kč)</option>
+                    </select>
+                    <button type="submit">Rezervovat</button>
+                </form>
+                <div id="form-status" class="form-status" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <img src="logo.png" alt="Národní Muzeum logo" class="footer-logo">
+                <p>Objevujte s námi historii, přírodu a umění v samotném srdci Prahy.</p>
+                <div class="social-icons">
+                    <a href="https://skolahostivar.cz/">X</a>
+                    <a href="https://skolahostivar.cz/">YT</a>
+                    <a href="https://skolahostivar.cz/">FB</a>
+                    <a href="https://skolahostivar.cz/">IG</a>
+                </div>
+            </div>
+
+            <div class="footer-col footer-links">
+                <h4>Pro návštěvníky</h4>
+                <a href="#faq">Často kladené dotazy (FAQ)</a>
+                <a href="#rezervace-moove">Naplánujte si návštěvu</a>
+                <a href="#rezervace-moove">Vstupenky a vstupné</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Kontakt</h4>
+                <p><strong>Adresa:</strong><br>Václavské náměstí 68<br>110 00 Praha 1</p>
+                <p><strong>Telefon:</strong><br><a href="tel:+420224497111">+420 224 497 111</a></p>
+                <p><strong>E-mail:</strong><br><a href="mailto:info@narodni-muzeum.cz">info@narodni-muzeum.cz</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Národní Muzeum (Šimon Carboch).</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
